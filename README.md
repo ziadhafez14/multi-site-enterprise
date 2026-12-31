@@ -78,5 +78,3 @@ SRV1 is static at 192.168.50.10 (DHCP server). SW1 and SW2 are managed at
 
 Built as the second portfolio lab after
 [small-enterprise-network](https://github.com/ziadhafez14/small-enterprise-network).
-IPsec VPN is not used because the Packet Tracer 2911 image in use does not
-support the `crypto isakmp` commands.
